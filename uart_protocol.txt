@@ -1,0 +1,12 @@
+UART Protocol — STM32 <-> LabVIEW
+
+Format:
+<START><TEMP:x.xx><PRESS:y.yy><RPM:z.zz><END>
+
+Example:
+<START><TEMP:25.4><PRESS:102.3><RPM:1450><END>
+
+Baud Rate: 115200 bps
+Data Bits: 8
+Parity: None
+Stop Bits: 1
